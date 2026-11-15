@@ -1,10 +1,9 @@
-# WebMon v2.3.0 for macOS & iOS/iPadOS (Build 41)
+# WebMon v2.3.0 for macOS & iOS/iPadOS (Build 43)
 
-## What's New in v2.3.0 (Build 41)
+## What's New in v2.3.0 (Build 43)
+- **Custom Card Layout Builder & Micro-Widgets**: Design custom 1–3 column Bento grids (`Default Stack`, `2×2 Flattened Bento`, `Dense 3-Column Matrix`, `Minimal Borderless`) with per-cell micro-widgets (`Linear Progress Bar`, `Mini Sparkline`, `Circular Ring`, `Status Pill`, `Text Only`), configurable padding/spacing/dividers, flattened `10pt` HUD corners, and automatic corner & refresh-bar clearance so edge items are never clipped.
 - **Full-Card Scrollbar-Free Item Expansion**: Widget cards across all 12 styles on macOS and iOS never display scrollbars and automatically expand extra prescribed items and multi-row items to fill 100% of the available card area.
 - **Tabbed Main DOM / Header / Footer Customization**: Customize widget components across `Main DOM` (default), `Header`, and `Footer` tabs. Link any captured DOM section or add custom Static Text, Environment Variables, Date/Time, or Last Refresh Time tokens individually into the widget header or footer.
 - **Configurable DOM Refresh Settle Wait Time (macOS & iOS)**: Configure the post-load DOM settle wait time (`0s–30s`, default `12s`) across Widget Cards, the Widget Customization Editor, the Browser Picker, and App Settings on both macOS and iOS so async XHR/SPA hydration completes before capturing.
-- **Multi-Step Undo & Copy Widget**: Undo mistakes while editing widgets with a 1-click **Undo** button, or duplicate any widget's full configuration, auth profile, refresh cadence, and DOM components with **Copy Widget** (prompting for a new widget name before saving).
-- **Up to 100 Data Items per Card & Extra Prescribed Card Items**: Display up to 100 items in multi-item cards and append extra visible or hidden (`isHiddenInCard`) items to prescribed single-metric card styles while retaining their DOM configuration.
-- **Reopen DOM Chooser at URL & In-Place Update**: Jump straight from widget customization back to the interactive DOM chooser at the widget's URL, select additional DOM elements, and tap **Update Widget**.
-- **10 Font Family Options & Per-Element Overflow Growth**: Choose from 10 font families (`System Sans`, `Monospaced`, `Rounded`, `Serif`, `Avenir Next`, `Futura`, `Helvetica Neue`, `Menlo`, `Georgia`, `Chalkboard SE`) and toggle per-element overflow growth on macOS and iOS.
+- **Multi-Step Undo, Copy Widget & Reopen DOM Chooser at URL**: Undo edits with 1-click **Undo**, duplicate any widget with **Copy Widget**, or jump straight back to the interactive DOM chooser at the widget's URL to append new elements in place.
+- **10 Font Family Options & One-Time WebMon Pro (`$4.99`)**: Choose from 10 font families with per-element overflow growth. Includes 1 free configurable & pinnable HUD out of the box, with a one-time `$4.99` WebMon Pro unlock (and Restore Purchases) for unlimited HUDs on iOS/iPadOS.

@@ -1,32 +1,55 @@
-# WebMon Feature Guide (v2.2.1)
+# WebMon Feature & User Guide (v2.3.0 — Build 43)
 
-## 1. Selecting Website Components, JSON/XML Fields, or Custom Tokens
-1. Open the **Browser & Picker** tab (`globe.desk.fill`) on macOS or the **Touch Picker** tab on iPhone/iPad.
-2. Enter any website URL, REST JSON endpoint (such as `https://api.github.com/rate_limit`), or XML/RSS feed (or pick a preset such as `loweffort://dashboard-demo`, `https://www.githubstatus.com`, or `http://localhost:3000`).
-3. If the website requires authentication, switch to **Browse / Sign-In Mode** to sign in interactively, or click **Auto-Fill Login** to inject credentials from your local Keychain Vault.
-4. Switch **Select Components: ON** and hover/tap any card, chart, table, metric, or auto-formatted JSON/XML field card on the page to add it to your widget basket.
-5. **Visual + Code JSON/XML Data Mapper (`{ } JSON / XML Mapper`)**:
-   - When an endpoint returns JSON or XML, WebMon automatically formats each leaf node into an interactive card (`[data-wm-path="..."]`) and enables the **`{ } JSON / XML Mapper`** sheet.
-   - Use the **Visual Field Tree** to search and click any node to set it as the **Target Value Path** (`$.resources.core.remaining` or `/rss/channel/item[0]/latency`) or **Dynamic Label Path** (`$.resources.core.resource` or `/rss/channel/item[0]/title`).
-   - Switch to **Code & Path Query** mode to inspect/pretty-print raw JSON or XML, write custom JSONPath/XMLPath expressions, and compose **Value Format Templates** (`{{value}} / {{$.resources.core.limit}} req` or `{{label}}: {{value}}`) with real-time evaluation preview.
-6. **Static Text, Environment Variables & Date/Time Tokens**:
-   - Add custom **Static Text**, **Environment Variables** (`$USER`, `$HOST`, `$SHELL`, `$PWD`), or **Live Date/Time Presets** alongside web/API selectors, and customize each item's **Font Size, Weight, Style, Design, and Color**.
-7. Choose your **Intermittent Refresh Interval** (`5s` to `60m`), initial window size preset, and click **Create & Pin Resizable Widget**.
+## Quick-Start Guide: Creating a Live DOM Widget
 
-## 2. 12 Adaptive Telemetry Cards, Smart Data Dissolve & Resizable Desktop Widgets
-- Drag the header bar or the dedicated cross-arrow move anchor (`NativeWindowDragHandle`) of any floating desktop widget to reposition it on your active display.
-- Drag the bottom-right corner grip (`WindowResizeGripView`) or use the size preset menu to resize the widget to any dimensions.
-- Adjust page zoom (`−` / `+`) or switch between **Live WebKit DOM View** and **12 Adaptive Telemetry Card Styles** (`History Bars`, `Area Line`, `Horizontal Bar`, `Tachometer`, `Utilization Ring`, `Stat Tiles`, `Half Gauge`, `Signal Strip`, `Delta Comparison`, `Hero Center Metric`, `Key-Value Table`, and `Monospace Terminal`) with **Smart Data Dissolve** (automatic HTML tag stripping, `Label : Value` splitting, and duration-aware numeric extraction).
-- Widgets refresh intermittently according to their schedule (supporting Soft DOM Poll, In-Page Fetch Re-Run, and Full Page Reload across SPA routes), recording latency and DOM content diffs in the **Refresh & Diff Log** tab.
+Use a **DOM Widget** when you want to pin a live visual section of a webpage (such as a status banner, chart, build matrix, or billing card) or extract a single live DOM element onto your macOS Desktop, iPhone/iPad Home Screen, or iOS Lock Screen.
 
-## 3. Local Sign-In & Keychain Credential Vault
-- Open the **Sign-In & Auth Vault** tab (`key.fill`) to create or edit credential profiles stored locally in the Apple Keychain (`com.loweffort.webwidget.vault`).
-- Supported authentication modes:
-  - **Form Sign-In Auto-Fill**: Automatically populates username/password selectors and optionally submits login forms.
-  - **HTTP Basic / Challenge Auth**: Automatically answers `WKNavigationDelegate` HTTP Basic/Digest challenges.
-  - **Bearer Token / Custom Header**: Injects `Authorization: Bearer ...` or custom API headers into widget requests.
-  - **Stored Session Cookies**: Captures live signed-in cookies from `WKHTTPCookieStore` and re-injects them before widget refreshes.
+1. **Open the Browser / Touch DOM Picker**:
+   - **macOS**: Open the **Browser & Picker** tab (`globe.desk.fill`) in the left sidebar.
+   - **iPhone / iPad**: Open the **Touch Picker** tab at the bottom of the screen.
+2. **Load Your Target URL & Authenticate (Optional)**:
+   - Enter any URL (or choose the offline-safe sample dashboard `loweffort://dashboard-demo`, `https://www.githubstatus.com`, or `https://api.github.com/rate_limit`) and tap **Go / Load URL**.
+   - If the page requires sign-in, stay in **Browse Mode** (`Select Components: OFF` / `Pick Element: OFF`) to sign in normally, or pick a saved profile from **Keychain Auth Vault** to auto-fill credentials or inject Bearer/API headers.
+3. **Set DOM Settle Wait Time (`0s–30s`, Default `12s`)**:
+   - For Single-Page Apps (SPAs) or dashboards that fetch charts asynchronously after page load, set **DOM Settle Wait** (`⏱ 12s` by default) so WebMon waits for client-side hydration to finish and ignores transient `"Loading..."` skeletons.
+4. **Select the DOM Section**:
+   - Toggle **Select Components: ON** (macOS) or **Pick Element: ON** (iOS).
+   - Hover and click (macOS) or tap (iOS) the webpage section you want to isolate. WebMon highlights the element border and records its CSS selector (e.g., `#pipeline-summary-card`), bounding box, and live text snapshot.
+5. **Choose Display Mode & Framing**:
+   - **Live DOM Snapshot / Web Component Mode**: Preserves the exact visual rendering of the selected webpage region. Use **Zoom (`50%–250%`)**, **Pan (`X` / `Y` offset)**, or **Fit Element** to frame the section, and toggle **Header / Footer** bars off for **100% Full-Card Edge-to-Edge Bleed**.
+   - **Native Telemetry Card Mode**: Automatically dissolves the DOM element's text into a crisp native SwiftUI card (stripping `<div>` tags and splitting `Label : Value`).
+6. **Set Refresh Cadence & Pin**:
+   - Pick an auto-refresh interval (`5s` to `60m`) and tap **Create & Pin Widget** (or add a **WebMon** widget on your iOS Home Screen / Lock Screen).
 
-## 4. Cross-App Low Effort Suite Synchronization & iCloud Sync
-- Sign in with Apple to sync custom widgets, DOM & JSON/XML selectors, per-item typography, backgrounds, and Lock Screen/iPad ExtraLarge widgets across Mac, iPhone, and iPad via iCloud.
-- Open **Settings & Sync** (`slider.horizontal.3`) to sync your active Studio Theme, custom accent swatch, monogram role (`WM`/`WE`/`LE`), and HUD window settings with **PerfMon**, **EventMon**, and **VolMon**.
+---
+
+## Quick-Start Guide: Creating a Multi-Item Card Widget
+
+Use a **Multi-Item Card Widget** when you want to combine multiple DOM elements, REST JSON/XML fields, and custom tokens (up to **100 items per card**) into a single unified HUD with zero scrollbars.
+
+1. **Stage Multiple Items in the Basket**:
+   - With **Select Components: ON** in the Browser / Touch Picker, click or tap **2 or more elements** on the webpage (for example: `Codex Usage %`, `Resets in 6d 22h`, `55,603 credits remaining`, and `Updated timestamp`).
+   - *JSON / XML Endpoints*: If the URL returns JSON or XML, tap **`{ } JSON / XML Mapper`** and tap **Label** or **Value** on multiple nodes in the interactive tree (`$.resources.core.remaining`, `$.components[0].status`, etc.).
+2. **Add or Append Items Later (`Reopen DOM Chooser at URL`)**:
+   - Already created a widget and want to add more items? Open **Customize Widget** and tap **Reopen DOM Chooser at URL**. WebMon opens the picker directly at that widget's URL—tap additional DOM elements and tap **Update Widget** to append them in place.
+3. **Organize Across `Main DOM`, `Header`, and `Footer` Tabs**:
+   - In **Customize Widget**, switch between the three component placement tabs:
+     - **`Main DOM` (Default)**: Items displayed inside the main card body (up to 100 items).
+     - **`Header` Tab**: Link any captured DOM section or add custom Static Text, Environment Variables (`$USER`, `$HOST`), or Date/Time tokens into the top header bar.
+     - **`Footer` Tab**: Link a DOM status line or add a **Last Refresh Time** / custom token into the bottom footer bar.
+   - Use the **Eye icon (`Visible` / `Hidden`)** on any item to hide or reveal it in the card without losing its DOM selector configuration, or use **Undo** (`↩`) and **Copy Widget** (`❐`) at any time.
+4. **Pick a Multi-Item Card Style or Custom Card Layout Builder**:
+   - **Prescribed Multi-Item & Gauge Styles**: Choose **Progress Gauge** (primary progress bar at top + all additional visible items expanded evenly below), **Multi-Row List / Key-Value Table**, **Split Label : Value**, or **Monospace Terminal**. Cards never show a scrollbar and automatically expand items to fill 100% of the card area.
+   - **Custom Card Layout Builder (`Custom Layout`)**:
+     - Switch to **Custom Card Layout** and pick a quick preset (**Default Stack**, **2×2 Flattened Bento**, **Dense 3-Column Matrix**, or **Minimal Borderless**) or customize every parameter:
+     - **Grid & Geometry**: Set **Grid Columns (`1–3`)**, **Corner Radius (`0–24pt`, default `10pt` flattened)**, **Outer Padding (`6–28pt`)**, **Item Spacing (`2–20pt`)**, **Divider Style**, and **Top Control Bar Clearance** (ensuring corner items are never clipped by rounded edges or overlapped by the refresh bar).
+     - **Per-Cell Micro-Widgets**: Assign each item its own **Column Span** (`1 col` or `Full Width`), **Cell Alignment**, and **Micro-Widget** (`Auto`, `Text Only`, `Linear Progress Bar`, `Mini Sparkline`, `Circular Gauge`, or `Status Pill`), plus per-item **Font Family (10 fonts)**, **Size**, **Weight**, and **Color**.
+5. **Save & Pin Across macOS and iOS**:
+   - Tap **Save Changes**. Your multi-item HUD updates immediately on your macOS desktop and syncs via iCloud (`iCloud.com.loweffort.webmon`) to your iPhone, iPad, Home Screen, and Lock Screen widgets.
+
+---
+
+## One-Time WebMon Pro (`$4.99`) & Restore Purchases (iOS / iPadOS)
+- **Free Tier**: Includes **1 fully configurable and pinnable HUD widget** (supporting all 12 telemetry card styles, Custom Card Layout Builder, live DOM picker, and JSON/XML mapper).
+- **WebMon Pro (`com.loweffort.webmon.pro.unlimited` — `$4.99` One-Time Non-Consumable)**: Unlocks **unlimited HUD widgets** and simultaneous multi-widget pinning across the iOS Home Screen, Lock Screen, and iPad ExtraLarge canvas.
+- **Restore Purchases**: Available directly in the **Account & Vault** tab and on the **WebMon Pro** sheet via StoreKit 2 (`AppStore.sync()`).
