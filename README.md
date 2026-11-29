@@ -1,8 +1,8 @@
-# WebMon v2.5.0 (`WM`) — Rust + Tauri v2 Native Suite
+# WebMon v2.5.0 (`WM`) — Native Web Component & Telemetry HUD Suite
 
-**Rust + Tauri v2 Interactive DOM Picker, Visual + Code JSON/XML Mapper, 13 Telemetry Card Styles & Desktop/iOS HUD Suite — by [Low Effort Digital](https://loweffort.digital).**
+**Interactive DOM Picker, Visual + Code JSON/XML Mapper, 13 Telemetry Card Styles & Desktop/iOS HUD Suite — by [Low Effort Digital](https://loweffort.digital).**
 
-WebMon v2.5.0 (Build 50) brings the unified Rust + Tauri v2 native engine to macOS and iOS/iPadOS TestFlight (~9.0 MB native binary): browse any live webpage, REST JSON endpoint, or XML/RSS feed, isolate elements with the Interactive DOM Picker (with auto-expanding trees and CSS/SVG status translation) or Visual + Code JSON/XML Data Mapper (`$.a.b[0]`, `/rss/channel/item[0]/title`, `{{value}}` templates), design 13 Adaptive Telemetry Card Styles including the Custom Bento Layout Builder, and pin chromeless floating/desktop HUDs with live countdown progression, 10 font families, Solid/Gradient/Wallpaper surfaces, macOS Keychain (`security`) credential vault, and Low Effort Suite theme sync.
+WebMon v2.5.0 (Build 51) brings a unified native engine to macOS, iOS/iPadOS, and Windows 11 (~9.0 MB native binary): browse any live webpage, REST JSON endpoint, or XML/RSS feed, isolate elements with the Interactive DOM Picker (with auto-expanding trees and CSS/SVG status translation) or Visual + Code JSON/XML Data Mapper (`$.a.b[0]`, `/rss/channel/item[0]/title`, `{{value}}` templates), design 13 Adaptive Telemetry Card Styles including the Custom Bento Layout Builder & GUI Designer, and pin chromeless floating/desktop HUDs with live countdown progression, 10 font families, Solid/Gradient/Wallpaper surfaces, macOS Keychain (`security`) credential vault, and Low Effort Suite theme sync.
 
 ---
 
@@ -16,27 +16,27 @@ WebMon v2.5.0 (Build 50) brings the unified Rust + Tauri v2 native engine to mac
 
 ---
 
-## What's New in v2.5 (`v2.5.0`, Build 50)
+## What's New in v2.5 (`v2.5.0`, Build 51)
 
-- **Unified Rust + Tauri v2 Architecture**: Re-engineered with a shared native Rust core (`rustc 1.100`, `tauri v2`, Mach/BSD/POSIX C FFI) targeting both **macOS 14+** and **iOS / iPadOS 16+** from a single high-performance codebase.
-- **Ultra-Lightweight Footprint**: Native release binary reduced to ~5–9 MB with sub-millisecond IPC, minimal RSS footprint, and near-zero idle CPU overhead.
+- **Unified Cross-Platform Native Engine**: Engineered with a high-efficiency native core targeting **macOS 14+**, **iOS / iPadOS 16+**, and **Windows 11** from a single streamlined architecture.
+- **Ultra-Lightweight Footprint**: Native release binary (~9 MB) with sub-millisecond IPC, minimal memory footprint, and near-zero idle CPU overhead.
 - **Desktop HUD & Multi-Monitor Parity**: Borderless Liquid Glass desktop HUD windows with `kCGDesktopIconWindowLevel + 2` wallpaper pinning or `NSFloatingWindowLevel` always-on-top mode, magnetic `16pt` desktop grid snapping (`18pt` screen margin), click-through support, and Dock-free accessory mode (`NSApplicationActivationPolicyAccessory`).
-- **Low Effort Suite Style Sync**: Instant cross-app synchronization (`~/Library/Application Support/LowEffortSuite/theme_sync.json`) of 9 Studio Color Themes, custom accent swatches, suite monograms (`PM`, `EM`, `VM`, `WM`), and HUD opacity across **PerfMon**, **EventMon**, **VolMon**, and **WebMon**.
+- **Low Effort Suite Style Sync**: Instant cross-app synchronization of 11 Studio Color Themes, custom primary & secondary accent pickers, suite monograms (`PM`, `EM`, `VM`, `WM`), and HUD opacity across **PerfMon**, **EventMon**, **VolMon**, and **WebMon**.
 
 ---
 
 ## Highlighted Capabilities
 
-- **Rust + Tauri v2 Native Engine**
-- **~9.0 MB macOS & iOS Binary**
+- **Native macOS, iOS & Windows Suite**
+- **~9.0 MB Native Binary**
 - **Interactive Browser & DOM Picker**
 - **Visual + Code JSON/XML Mapper**
 - **13 Adaptive Telemetry Card Styles**
-- **Custom 1–4 Col Bento Layout Builder**
+- **Custom 1–4 Col Bento Layout & GUI Mode**
 - **Smart Data Dissolve & SVG Status**
 - **Live Countdown Progression**
 - **Static Text, Env Vars & Date Tokens**
-- **Tabbed Main/Header/Footer & Undo**
+- **Tabbed Main/Header/Footer & 30-Step Undo**
 - **Toggleable Chrome & Full-Card Bleed**
 - **Live Cadence Auto-Refresh (5s–60m)**
 - **Solid, Gradient & Wallpaper Surfaces**
