@@ -2,7 +2,7 @@
 
 **Interactive DOM Picker, Visual + Code JSON/XML Mapper, 13 Telemetry Card Styles & Desktop/iOS HUD Suite — by [Low Effort Digital](https://loweffort.digital).**
 
-WebMon v2.5.0 (Build 56) brings a unified native engine to macOS, iOS/iPadOS, and Windows 11 (~9.0 MB native binary): browse any live webpage, REST JSON endpoint, or XML/RSS feed, isolate elements with the Interactive DOM Picker (with auto-expanding trees and CSS/SVG status translation) or Visual + Code JSON/XML Data Mapper (`$.a.b[0]`, `/rss/channel/item[0]/title`, `{{value}}` templates), design 13 Adaptive Telemetry Card Styles including the Custom Bento Layout Builder & GUI Designer, and pin chromeless floating/desktop HUDs with live countdown progression, 10 font families, Solid/Gradient/Wallpaper surfaces, macOS Keychain (`security`) credential vault, and Low Effort Suite theme sync.
+WebMon v2.5.0 (Build 57) brings a unified native engine to macOS, iOS/iPadOS, and Windows 11 (~9.0 MB native binary): browse any live webpage, REST JSON endpoint, or XML/RSS feed, isolate elements with the Interactive DOM Picker (with auto-expanding trees and CSS/SVG status translation) or Visual + Code JSON/XML Data Mapper (`$.a.b[0]`, `/rss/channel/item[0]/title`, `{{value}}` templates), design 13 Adaptive Telemetry Card Styles including the Custom Bento Layout Builder & GUI Designer, and pin chromeless floating/desktop HUDs with live countdown progression, 10 font families, Solid/Gradient/Wallpaper surfaces, macOS Keychain (`security`) credential vault, and Low Effort Suite theme sync.
 
 ---
 
@@ -16,7 +16,7 @@ WebMon v2.5.0 (Build 56) brings a unified native engine to macOS, iOS/iPadOS, an
 
 ---
 
-## What's New in v2.5 (`v2.5.0`, Build 56)
+## What's New in v2.5 (`v2.5.0`, Build 57)
 
 - **Unified Cross-Platform Native Engine**: Engineered with a high-efficiency native core targeting **macOS 14+**, **iOS / iPadOS 16+**, and **Windows 11** from a single streamlined architecture.
 - **Ultra-Lightweight Footprint**: Native release binary (~9 MB) with sub-millisecond IPC, minimal memory footprint, and near-zero idle CPU overhead.
