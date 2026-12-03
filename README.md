@@ -2,7 +2,7 @@
 
 **Interactive DOM Picker, Visual + Code JSON/XML Mapper, 13 Telemetry Card Styles & Desktop/iOS HUD Suite — by [Low Effort Digital](https://loweffort.digital).**
 
-WebMon v2.5.0 (Build 71) brings a unified native engine to macOS, iOS/iPadOS, and Windows 11 (~9.0 MB native binary): browse any live webpage, SPA, REST JSON endpoint, or XML/RSS feed, isolate elements with the Interactive DOM Picker (with automatic Browse-Mode click recording & replay for modal/drawer SPAs, live SPA route tracking, auto-expanding trees, and CSS/SVG status translation) or Visual + Code JSON/XML Data Mapper (`$.a.b[0]`, `/rss/channel/item[0]/title`, `{{value}}` templates), design 13 Adaptive Telemetry Card Styles including the Custom Bento Layout Builder, iOS Lock Screen Widget Styles & GUI Designer (with custom Header & Footer token strips, instant old-widget editing, 1-tap DOM Picker access, sticky iOS Dynamic Island safe-area chrome, and Fit All / Zoom / Surface Contrast live DOM controls), and pin chromeless floating/desktop HUDs with decoupled 1Hz refresh timers, cached fast headless WKWebView SPA refresh honoring full Settle Wait budgets, honest live cycle/stale reporting, iOS background sync, 10 font families, Solid/Gradient/Wallpaper surfaces, zero-prompt Data Protection Keychain credential vault, loop-safe installer automation, and Low Effort Suite theme sync.
+WebMon v2.5.0 (Build 72) brings a unified native engine to macOS, iOS/iPadOS, and Windows 11 (~9.0 MB native binary): browse any live webpage, SPA, REST JSON endpoint, or XML/RSS feed, isolate elements with the Interactive DOM Picker (with automatic Browse-Mode click recording & replay for modal/drawer SPAs, live SPA route tracking, auto-expanding trees, and CSS/SVG status translation) or Visual + Code JSON/XML Data Mapper (`$.a.b[0]`, `/rss/channel/item[0]/title`, `{{value}}` templates), design 13 Adaptive Telemetry Card Styles including the Custom Bento Layout Builder, iOS Lock Screen Widget Styles & GUI Designer (with custom Header & Footer token strips, instant old-widget editing, 1-tap DOM Picker access, sticky iOS Dynamic Island safe-area chrome, and Fit All / Zoom / Surface Contrast live DOM controls), and pin chromeless floating/desktop HUDs with decoupled 1Hz refresh timers, cached fast headless WKWebView SPA refresh honoring full Settle Wait budgets, honest live cycle/stale reporting, iOS background sync, 10 font families, Solid/Gradient/Wallpaper surfaces, zero-prompt Data Protection Keychain credential vault, loop-safe installer automation, and Low Effort Suite theme sync.
 
 ---
 
@@ -16,7 +16,7 @@ WebMon v2.5.0 (Build 71) brings a unified native engine to macOS, iOS/iPadOS, an
 
 ---
 
-## What's New in v2.5 (`v2.5.0`, Build 71)
+## What's New in v2.5 (`v2.5.0`, Build 72)
 
 - **Automatic Pre-Capture Click Recording & Replay (Auto-Steps for Modal/Drawer SPAs)**: Clicks performed in **Browse / Sign-In Mode** (such as opening a Settings Gear icon → clicking a "Models" menu item) are recorded automatically using resilient 6-tier locators (`data-testid`, `aria-label`, structural selector, exact visible text, and SVG icon path fingerprint) and replayed automatically on every headless background refresh AND whenever you reopen the widget in the DOM Picker — with an inline `⚡ Auto-Steps` strip (`▶ Test`, step removal, and `Clear`) in both Picker and Customize.
 
