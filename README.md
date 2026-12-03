@@ -2,7 +2,7 @@
 
 **Interactive DOM Picker, Visual + Code JSON/XML Mapper, 13 Telemetry Card Styles & Desktop/iOS HUD Suite — by [Low Effort Digital](https://loweffort.digital).**
 
-WebMon v2.5.0 (Build 62) brings a unified native engine to macOS, iOS/iPadOS, and Windows 11 (~9.0 MB native binary): browse any live webpage, REST JSON endpoint, or XML/RSS feed, isolate elements with the Interactive DOM Picker (with auto-expanding trees and CSS/SVG status translation) or Visual + Code JSON/XML Data Mapper (`$.a.b[0]`, `/rss/channel/item[0]/title`, `{{value}}` templates), design 13 Adaptive Telemetry Card Styles including the Custom Bento Layout Builder & GUI Designer, and pin chromeless floating/desktop HUDs with live countdown progression, 10 font families, Solid/Gradient/Wallpaper surfaces, macOS Keychain (`security`) credential vault, and Low Effort Suite theme sync.
+WebMon v2.5.0 (Build 66) brings a unified native engine to macOS, iOS/iPadOS, and Windows 11 (~9.0 MB native binary): browse any live webpage, SPA, REST JSON endpoint, or XML/RSS feed, isolate elements with the Interactive DOM Picker (with auto-expanding trees and CSS/SVG status translation) or Visual + Code JSON/XML Data Mapper (`$.a.b[0]`, `/rss/channel/item[0]/title`, `{{value}}` templates), design 13 Adaptive Telemetry Card Styles including the Custom Bento Layout Builder, iOS Lock Screen Widget Styles & GUI Designer (with non-destructive canvas hide/show and Fit All / Zoom / Surface Contrast live DOM controls), and pin chromeless floating/desktop HUDs with headless WKWebView SPA refresh, iOS background sync, 10 font families, Solid/Gradient/Wallpaper surfaces, zero-prompt Data Protection Keychain credential vault, and Low Effort Suite theme sync.
 
 ---
 
@@ -16,12 +16,13 @@ WebMon v2.5.0 (Build 62) brings a unified native engine to macOS, iOS/iPadOS, an
 
 ---
 
-## What's New in v2.5 (`v2.5.0`, Build 62)
+## What's New in v2.5 (`v2.5.0`, Build 66)
 
-- **Unified Cross-Platform Native Engine**: Engineered with a high-efficiency native core targeting **macOS 14+**, **iOS / iPadOS 16+**, and **Windows 11** from a single streamlined architecture.
-- **Ultra-Lightweight Footprint**: Native release binary (~9 MB) with sub-millisecond IPC, minimal memory footprint, and near-zero idle CPU overhead.
-- **Desktop HUD & Multi-Monitor Parity**: Borderless Liquid Glass desktop HUD windows with `kCGDesktopIconWindowLevel + 2` wallpaper pinning or `NSFloatingWindowLevel` always-on-top mode, magnetic `16pt` desktop grid snapping (`18pt` screen margin), click-through support, and Dock-free accessory mode (`NSApplicationActivationPolicyAccessory`).
-- **Low Effort Suite Style Sync**: Instant cross-app synchronization of 11 Studio Color Themes, custom primary & secondary accent pickers, suite monograms (`PM`, `EM`, `VM`, `WM`), and HUD opacity across **PerfMon**, **EventMon**, **VolMon**, and **WebMon**.
+- **Headless JS/SPA Refresh & iOS Background Sync**: Automatic headless `WKWebView` escalation for JavaScript-rendered SPAs, shared-Keychain WidgetKit authentication, honest staleness timestamps, and iOS `BGAppRefreshTask` scheduling so Home & Lock Screen widgets stay current.
+- **Live DOM Display & Zoom Controls**: Strips lazy-image placeholder boxes, upgrades deferred images, adds `Fit All`, `Fit Width`, `Manual` zoom (`25%–300%`), and surface contrast controls (`Auto`, `Dark`, `Light`, `Transparent`) in both the Widget Editor and Desktop HUDs.
+- **iOS Lock Screen Styles & GUI Canvas Layer Visibility**: Restored Lock Screen style configuration on iOS alongside per-object Hide/Show on the GUI Canvas (preserving underlying data items for custom gauges/charts).
+- **macOS Browser/Picker & Zero-Prompt Data Protection Keychain**: Fixed native `WKWebView` clipping over the URL bar, made Selected Basket fully scrollable with a sticky Create & Pin action, and migrated macOS Keychain storage strictly to the Data Protection Keychain (`kSecUseDataProtectionKeychain`) eliminating legacy Login Keychain startup dialogs.
+- **Unified Cross-Platform Native Engine & Desktop HUD Parity**: Borderless Liquid Glass desktop HUD windows (`kCGDesktopIconWindowLevel + 2` or floating), magnetic `16pt` grid snapping, Dock-free accessory mode, and cross-app Low Effort Suite theme & icon sync.
 
 ---
 
